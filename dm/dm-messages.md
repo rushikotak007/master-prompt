@@ -9,5 +9,5 @@ Hey! Thanks for commenting 🙌 Here's the Master Prompt. Paste the next message
 → paste the contents of `dm-prompt.txt` (851 characters)
 
 **Message 3 (optional: full version / Claude Code)**
-Want the full version with checklists for coding, design, editing and research? It's here: [LINK TO REPO OR PAGE]
+Want the full version with checklists for coding, design, editing and research? It's here: https://github.com/rushikotak007/master-prompt/blob/main/PROMPT.md
 Claude Code users: clone it into ~/.claude/skills/master-prompt and type /master-prompt.

@@ -1,0 +1,13 @@
+Here's the Master Prompt skill 🔥 It turns any rough prompt into a pro-level one: coding, design, editing, research, anything.
+
+Install it (Claude Code, Codex, Cursor + 75 more agents). Open your terminal and run:
+
+npx skills add rushikotak007/master-prompt -g
+
+Pick your agent when it asks. Done.
+
+Use it:
+Claude Code → /master-prompt your idea
+Other agents → "use master-prompt: your idea"
+
+No terminal? Just tell your agent: "Install the skill from github.com/rushikotak007/master-prompt"

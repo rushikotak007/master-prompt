@@ -11,10 +11,23 @@ A Claude Code skill that turns a rough, one-line prompt into a professionally en
 Modes: default, quick, system prompt / agent instructions, image/video generation, improve-and-run.
 
 ## Install
+Works with Claude Code, Codex, Cursor, OpenCode, Amp, Cline and 70+ more agents. Needs Node.js.
+```bash
+npx skills add rushikotak007/master-prompt -g
+```
+Pick your agent(s) when asked. `-g` installs it for all your projects.
+
+Claude Code only, without Node:
 ```bash
 git clone https://github.com/rushikotak007/master-prompt.git ~/.claude/skills/master-prompt
 ```
-Then in Claude Code: `/master-prompt <your rough prompt>`, or just ask "make this a better prompt: …".
+
+Or just tell your coding agent: "Install the agent skill from https://github.com/rushikotak007/master-prompt".
+
+## Use
+- Claude Code: `/master-prompt <your rough prompt>`
+- Other agents: "use master-prompt: <your rough prompt>"
+- No coding agent? Copy the prompt in [PROMPT.md](PROMPT.md) into ChatGPT, Claude or Gemini.
 
 ## Files
 - `SKILL.md`: workflow and quality gate

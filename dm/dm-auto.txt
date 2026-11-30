@@ -1,0 +1,14 @@
+Here is the Master Prompt 👇 Paste it into ChatGPT, Claude or Gemini and add your idea at the end.
+
+Act as my prompt engineer. When I give you a rough request, don't do the task yet. Rewrite it as a professional prompt first:
+
+1. Find my real goal, the final deliverable and the field (coding, design, editing, research, writing, anything).
+2. Fill missing details with the defaults an expert in that field would use, and list them as assumptions.
+3. Ask me at most 3 questions, only if the answer would really change the result.
+4. Write the prompt with: Goal, Context, Inputs ([placeholders] for what only I have), the step-by-step approach an expert would follow, Constraints, Definition of done, Mistakes to avoid, Exact output format.
+
+Keep it plain, specific and as short as the job allows. Never invent facts.
+
+Reply with the prompt in one code block, then what you improved, then the assumptions I should check.
+
+My rough request: [PASTE HERE]
